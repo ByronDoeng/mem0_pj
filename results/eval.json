@@ -1,0 +1,2103 @@
+{
+    "1": [
+        {
+            "question": "When Jon has lost his job as a banker?",
+            "answer": "19 January, 2023",
+            "response": "9 April 2023",
+            "category": "2",
+            "bleu_score": 0.23884377019126307,
+            "f1_score": 0.3333333333333333,
+            "llm_score": 0
+        },
+        {
+            "question": "When Gina has lost her job at Door Dash?",
+            "answer": "January, 2023",
+            "response": "January 2023",
+            "category": "2",
+            "bleu_score": 0.6065306597126334,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "How do Jon and Gina both like to destress?",
+            "answer": "by dancing",
+            "response": "Dancing",
+            "category": "4",
+            "bleu_score": 0.36787944117144233,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What do Jon and Gina both have in common?",
+            "answer": "They lost their jobs and decided to start their own businesses.",
+            "response": "Both support each other's dreams.",
+            "category": "1",
+            "bleu_score": 0.06993452279385044,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Why did Jon decide to start his dance studio?",
+            "answer": "He lost his job and decided to start his own business to share his passion.",
+            "response": "To turn his dancing passion into a business.",
+            "category": "4",
+            "bleu_score": 0.25523656890884816,
+            "f1_score": 0.4,
+            "llm_score": 1
+        },
+        {
+            "question": "What Jon thinks the ideal dance studio should look like?",
+            "answer": "By the water, with natural light and Marley flooring",
+            "response": "By the water",
+            "category": "1",
+            "bleu_score": 0.09697196786440505,
+            "f1_score": 0.5,
+            "llm_score": 1
+        },
+        {
+            "question": "When is Jon's group performing at a festival?",
+            "answer": "February, 2023",
+            "response": "March 2023",
+            "category": "2",
+            "bleu_score": 0.3032653298563167,
+            "f1_score": 0.5,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina launch an ad campaign for her store?",
+            "answer": "29 January, 2023",
+            "response": "April 2023",
+            "category": "2",
+            "bleu_score": 0.18393972058572117,
+            "f1_score": 0.4,
+            "llm_score": 0
+        },
+        {
+            "question": "When was Jon in Paris?",
+            "answer": "28 January 2023",
+            "response": "28 January 2023",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "Which city have both Jean and John visited?",
+            "answer": "Rome",
+            "response": "Paris",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina team up with a local artist for some cool designs?",
+            "answer": "February, 2023",
+            "response": "8 February 2023",
+            "category": "2",
+            "bleu_score": 0.6666666666666666,
+            "f1_score": 0.8,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Gina get her tattoo?",
+            "answer": "A few years ago",
+            "response": "A few years before 8 February 2023",
+            "category": "2",
+            "bleu_score": 0.42857142857142855,
+            "f1_score": 0.5454545454545454,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Jon start to go to the gym?",
+            "answer": "March, 2023",
+            "response": "9 March 2023",
+            "category": "2",
+            "bleu_score": 0.6666666666666666,
+            "f1_score": 0.8,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Gina open her online clothing store?",
+            "answer": "16 March, 2023",
+            "response": "April 2023",
+            "category": "2",
+            "bleu_score": 0.18393972058572117,
+            "f1_score": 0.4,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Jon start expanding his studio's social media presence?",
+            "answer": "April, 2023",
+            "response": "3 April 2023",
+            "category": "2",
+            "bleu_score": 0.6666666666666666,
+            "f1_score": 0.8,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Jon host a dance competition?",
+            "answer": "May, 2023",
+            "response": "May 2023",
+            "category": "2",
+            "bleu_score": 0.6065306597126334,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Jon go to a fair to get more exposure for his dance studio?",
+            "answer": "24 April, 2023",
+            "response": "25 April 2023",
+            "category": "2",
+            "bleu_score": 0.47768754038252614,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "Why did Gina decide to start her own clothing store?",
+            "answer": "She always loved fashion trends and finding unique pieces and she lost her job so decided it was time to start her own business.",
+            "response": "Lost job, pursue dream",
+            "category": "1",
+            "bleu_score": 0.007326255555493672,
+            "f1_score": 0.16,
+            "llm_score": 1
+        },
+        {
+            "question": "Do Jon and Gina start businesses out of what they love?",
+            "answer": "Yes",
+            "response": "Yes, both follow passions.",
+            "category": "1",
+            "bleu_score": 0.16666666666666669,
+            "f1_score": 0.4,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Gina interview for a design internship?",
+            "answer": "10 May, 2023",
+            "response": "10 May 2023",
+            "category": "2",
+            "bleu_score": 0.7165313105737893,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Gina get accepted for the design internship?",
+            "answer": "27 May, 2023",
+            "response": "No acceptance mentioned",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Jon start reading \"The Lean Startup\"?",
+            "answer": "May, 2023",
+            "response": "No information available",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina develop a video presentation to teach how to style her fashion pieces? ",
+            "answer": "June, 2023",
+            "response": "No evidence in memories",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How did Gina promote her clothes store?",
+            "answer": "worked with an artist to make unique fashion pieces, made limited-edition sweatshirts, got some new offers and promotions for online store, developed a video presentation showing how to style her pieces",
+            "response": "Gina promoted her store through offers, promotions, ads, and plans to collaborate with fashion bloggers and influencers.  \n\nAnswer: Offers, promotions, ads, influencers.",
+            "category": "1",
+            "bleu_score": 0.3221087281939586,
+            "f1_score": 0.34782608695652173,
+            "llm_score": 0
+        },
+        {
+            "question": "Which events has Jon participated in to promote his business venture?",
+            "answer": "fair, networking events, dance competition",
+            "response": "Dance competition, workshops, festival performance",
+            "category": "1",
+            "bleu_score": 0.5714285714285714,
+            "f1_score": 0.4000000000000001,
+            "llm_score": 1
+        },
+        {
+            "question": "What does Jon's dance studio offer?",
+            "answer": "one-on-one metoring and training to dancers,  workshops and classes to local schools and centers",
+            "response": "Workshops, classes, and dance competitions.",
+            "category": "1",
+            "bleu_score": 0.2084310098392542,
+            "f1_score": 0.37499999999999994,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Jon receive mentorship to promote his venture?",
+            "answer": "15 June, 2023",
+            "response": "No mentorship mentioned",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Did Jon and Gina both participate in dance competitions?",
+            "answer": "Yes",
+            "response": "Jon did; Gina competed.",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When was Jon in Rome?",
+            "answer": "June 2023",
+            "response": "Jon was never in Rome.",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Which cities has Jon visited?",
+            "answer": "Paris, Rome",
+            "response": "Paris",
+            "category": "1",
+            "bleu_score": 0.1353352832366127,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "When Jon is planning to open his dance studio?",
+            "answer": "20 June, 2023",
+            "response": "Already open in 2023",
+            "category": "2",
+            "bleu_score": 0.25,
+            "f1_score": 0.28571428571428575,
+            "llm_score": 1
+        },
+        {
+            "question": "How long did it take for Jon to open his studio?",
+            "answer": "six months",
+            "response": "Approximately 4 months.",
+            "category": "1",
+            "bleu_score": 0.25,
+            "f1_score": 0.4,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina design a limited collection of hoodies?",
+            "answer": "June 2023",
+            "response": "No information available.",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Jon visit networking events for his store?",
+            "answer": "20 June, 2023",
+            "response": "No evidence found",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina start being recognized by fashion editors?",
+            "answer": "July 2023",
+            "response": "No evidence in memories",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Jon start learning marketing and analytics tools?",
+            "answer": "July, 2023",
+            "response": "No information available",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Jon and Gina decide to collaborate to create dance content?",
+            "answer": "21 July 2023",
+            "response": "No evidence of collaboration decision date",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina mention Shia Labeouf?",
+            "answer": " 23 July, 2023",
+            "response": "Gina never mentioned Shia Labeouf.",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Gina go to a dance class with a group of friends?",
+            "answer": "21 July 2023",
+            "response": "No evidence found",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What is Gina's favorite style of dance?",
+            "answer": "Contemporary",
+            "response": "Contemporary dance",
+            "category": "4",
+            "bleu_score": 0.5,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What is Jon's favorite style of dance?",
+            "answer": "Contemporary",
+            "response": "Contemporary dance",
+            "category": "4",
+            "bleu_score": 0.5,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What was Gina's favorite dancing memory?",
+            "answer": "Winning first place at a regionals dance competition",
+            "response": "Gina's favorite dancing memory was her team's first-place win at a regional competition when she was fifteen.  \n\nAnswer: First-place win at 15",
+            "category": "4",
+            "bleu_score": 0.1153846153846154,
+            "f1_score": 0.23076923076923078,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of dance piece did Gina's team perform to win first place?",
+            "answer": "\"Finding Freedom\"",
+            "response": "The memories do not specify what kind of dance piece Gina's team performed to win first place. The only related memory is from Gina on 4:04 pm, 20 January 2023: \"Gina's favorite memory was her team's first-place win at a regional competition when Gina was fifteen.\" No details about the dance style or piece are mentioned.\n\nAnswer: Not specified",
+            "category": "4",
+            "bleu_score": 0.028571428571428577,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What do the dancers in the photo represent?",
+            "answer": "They are performing at the festival",
+            "response": "Memories for user Jon:\n- \"7:28 pm on 23 March, 2023: Jon has a photo of Jon and Gina after a dance class.\"\n\nMemories for user Gina:\n- \"10:33 am on 9 April, 2023: Gina thinks that photo looks awesome and brings back lots of memories.\"\n\nStep-by-step analysis:\n1. The photo mentioned is from \"7:28 pm on 23 March, 2023\" and shows Jon and Gina after a dance class.\n2. Gina later comments on the photo (on 10:33 am on 9 April, 2023), saying it \"brings back lots of memories.\"\n3. The dancers in the photo are Jon and Gina themselves, representing their shared experience in dance.\n4. Given Gina's reflection, the photo symbolizes meaningful personal memories tied to dancing together.\n\nAnswer:\nShared dance memories",
+            "category": "4",
+            "bleu_score": 0.012903225806451613,
+            "f1_score": 0.05063291139240506,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Gina say about the dancers in the photo?",
+            "answer": "They look graceful",
+            "response": "No mention of dancers in the photo",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What is Jon's attitude towards being part of the dance festival?",
+            "answer": "Glad",
+            "response": "Jon is excited and glad to be part of the festival.",
+            "category": "4",
+            "bleu_score": 0.08333333333333333,
+            "f1_score": 0.16666666666666669,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of flooring is Jon looking for in his dance studio?",
+            "answer": "Marley flooring",
+            "response": "Marley flooring",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Gina find for her clothing store on 1 February, 2023?",
+            "answer": "The perfect spot for her store",
+            "response": "On 1 February 2023, Gina received a yes reply from a wholesaler and chose comfy, great-looking furniture for her store.  \n\nAnswer: Wholesaler approval and furniture",
+            "category": "4",
+            "bleu_score": 0.10344827586206899,
+            "f1_score": 0.22222222222222224,
+            "llm_score": 0
+        },
+        {
+            "question": "What did Gina design for her store?",
+            "answer": "the space, furniture, and decor",
+            "response": "Dance-inspired fashion items",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What did Gina want her customers to feel in her store?",
+            "answer": "cozy and comfortable",
+            "response": "like they're in a cool oasis",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What did Jon say about Gina's progress with her store?",
+            "answer": "hard work's paying off",
+            "response": "Jon praised Gina's progress, calling her store awesome and congratulating her on her hard work paying off.  \n\nAnswer: Called store awesome, congratulated her",
+            "category": "4",
+            "bleu_score": 0.17857142857142858,
+            "f1_score": 0.27272727272727276,
+            "llm_score": 1
+        },
+        {
+            "question": "What made Gina choose the furniture and decor for her store?",
+            "answer": "personal style and customer comfort",
+            "response": "Chose furniture that looks great and is comfy",
+            "category": "4",
+            "bleu_score": 0.12500000000000003,
+            "f1_score": 0.15384615384615385,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Jon say about creating a special experience for customers?",
+            "answer": "It's the key to making them feel welcome and coming back",
+            "response": "Key to making customers feel welcome and return",
+            "category": "4",
+            "bleu_score": 0.45489799478447507,
+            "f1_score": 0.631578947368421,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Gina say about creating an experience for her customers?",
+            "answer": "making them want to come back",
+            "response": "Create a cool, inviting oasis for customers.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "How is Gina's store doing?",
+            "answer": "The store is doing great.",
+            "response": "Gina's store is doing well with increased sales.",
+            "category": "4",
+            "bleu_score": 0.4,
+            "f1_score": 0.4615384615384615,
+            "llm_score": 1
+        },
+        {
+            "question": "What does Gina's tattoo symbolize?",
+            "answer": "Freedom and expressing herself through dance",
+            "response": "Freedom and dancing without worry",
+            "category": "4",
+            "bleu_score": 0.3274923012311928,
+            "f1_score": 0.3636363636363636,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Jon and Gina compare their entrepreneurial journeys to?",
+            "answer": "dancing together and supporting each other",
+            "response": "A rollercoaster",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What advice does Gina give to Jon about running a successful business?",
+            "answer": "build relationships with customers, create a strong brand image, stay positive",
+            "response": "Gina seeks advice from Jon, not the other way around.",
+            "category": "4",
+            "bleu_score": 0.07667036788577694,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Why did Jon shut down his bank account?",
+            "answer": "for his business",
+            "response": "To support his business",
+            "category": "4",
+            "bleu_score": 0.5,
+            "f1_score": 0.5714285714285715,
+            "llm_score": 1
+        },
+        {
+            "question": "Why did Gina combine her clothing business with dance?",
+            "answer": "she is passionate about dance and fashion",
+            "response": "To share her love of dance and fashion creatively.",
+            "category": "4",
+            "bleu_score": 0.3,
+            "f1_score": 0.375,
+            "llm_score": 1
+        },
+        {
+            "question": "What does Jon's dance make him?",
+            "answer": "happy",
+            "response": "Jon's dance makes him joyful and fulfilled.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Gina receive from a dance contest?",
+            "answer": "a trophy",
+            "response": "A trophy",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "How does Gina stay confident in her business?",
+            "answer": "By reminding herself of her successes and progress, having a support system, and focusing on why she started",
+            "response": "By reminding herself of her successes and progress.",
+            "category": "4",
+            "bleu_score": 0.2618442918312065,
+            "f1_score": 0.6399999999999999,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of professional experience did Gina get accepted for on May 23, 2023?",
+            "answer": "fashion internship",
+            "response": "No acceptance on May 23, 2023",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Where is Gina's fashion internship?",
+            "answer": "fashion department of an international company",
+            "response": "International company fashion department",
+            "category": "4",
+            "bleu_score": 0.6065306597126334,
+            "f1_score": 0.8,
+            "llm_score": 1
+        },
+        {
+            "question": "What book is Jon currently reading?",
+            "answer": "The Lean Startup",
+            "response": "No information available",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What is Jon offering to the dancers at his dance studio?",
+            "answer": "One-on-one mentoring and training",
+            "response": "Workshops and classes.",
+            "category": "4",
+            "bleu_score": 0.25,
+            "f1_score": 0.28571428571428575,
+            "llm_score": 0
+        },
+        {
+            "question": "How does Jon use the clipboard with a notepad attached to it?",
+            "answer": "To set goals, track achievements, and find areas for improvement",
+            "response": "No information available",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Jon tell Gina he won't do?",
+            "answer": "quit",
+            "response": "Jon tells Gina he won't give up.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Jon take a trip to Rome for?",
+            "answer": "To clear his mind",
+            "response": "Jon did not take a trip to Rome.",
+            "category": "4",
+            "bleu_score": 0.11111111111111109,
+            "f1_score": 0.16666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "What is Jon working on opening?",
+            "answer": "a dance studio",
+            "response": "Jon is working on opening a dance studio.",
+            "category": "4",
+            "bleu_score": 0.3333333333333333,
+            "f1_score": 0.5454545454545454,
+            "llm_score": 1
+        },
+        {
+            "question": "How does Gina describe the studio that Jon has opened?",
+            "answer": "amazing",
+            "response": "Gina hasn't described Jon's studio as opened yet.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How does Jon feel about the opening night of his dance studio?",
+            "answer": "excited",
+            "response": "Excited and fulfilled, seeing progress.",
+            "category": "4",
+            "bleu_score": 0.14285714285714285,
+            "f1_score": 0.33333333333333337,
+            "llm_score": 1
+        },
+        {
+            "question": "How does Gina describe the feeling that dance brings?",
+            "answer": "magical",
+            "response": "Unique feeling, like air, essential to life",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Jon plan to do at the grand opening of his dance studio?",
+            "answer": "savor all the good vibes",
+            "response": "Host a dance competition",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Gina say to Jon about the grand opening?",
+            "answer": "Let's live it up and make some great memories",
+            "response": "No mention of grand opening",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What is the general sentiment about the upcoming grand opening?",
+            "answer": "excitement",
+            "response": "Excited and positive",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Gina make a limited edition line of?",
+            "answer": "Hoodies",
+            "response": "Fashion pieces inspired by dance.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "According to Gina, what makes Jon a perfect mentor and guide?",
+            "answer": "His positivity and determination",
+            "response": "No information provided",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What plans does Jon have after receiving advice at the networking event?",
+            "answer": "Sprucing up his business plan, tweaking his pitch to investors, and working on an online platform.",
+            "response": "Jon plans to host a dance competition and expand his studio.",
+            "category": "4",
+            "bleu_score": 0.18601171525668236,
+            "f1_score": 0.23076923076923075,
+            "llm_score": 0
+        },
+        {
+            "question": "What offer does Gina make to Jon regarding social media?",
+            "answer": "Helping with making content and managing his social media accounts.",
+            "response": "No offer regarding social media is made by Gina.",
+            "category": "4",
+            "bleu_score": 0.27145122541078787,
+            "f1_score": 0.2105263157894737,
+            "llm_score": 0
+        }
+    ],
+    "0": [
+        {
+            "question": "When did Caroline go to the LGBTQ support group?",
+            "answer": "7 May 2023",
+            "response": "1:56 pm on 8 May, 2023",
+            "category": "2",
+            "bleu_score": 0.2857142857142857,
+            "f1_score": 0.4444444444444444,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie paint a sunrise?",
+            "answer": "2022",
+            "response": "Last year (2022)",
+            "category": "2",
+            "bleu_score": 0.2,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What fields would Caroline be likely to pursue in her educaton?",
+            "answer": "Psychology, counseling certification",
+            "response": "Counseling and mental health",
+            "category": "3",
+            "bleu_score": 0.25,
+            "f1_score": 0.28571428571428575,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Caroline research?",
+            "answer": "Adoption agencies",
+            "response": "Adoption agencies",
+            "category": "1",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What is Caroline's identity?",
+            "answer": "Transgender woman",
+            "response": "Trans woman",
+            "category": "1",
+            "bleu_score": 0.5,
+            "f1_score": 0.5,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie run a charity race?",
+            "answer": "The sunday before 25 May 2023",
+            "response": "20 May 2023",
+            "category": "2",
+            "bleu_score": 0.24525296078096154,
+            "f1_score": 0.4444444444444444,
+            "llm_score": 1
+        },
+        {
+            "question": "When is Melanie planning on going camping?",
+            "answer": "June 2023",
+            "response": "Not planning; last trip was two weekends ago (early July 2023).",
+            "category": "2",
+            "bleu_score": 0.06666666666666667,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What is Caroline's relationship status?",
+            "answer": "Single",
+            "response": "Single, post-breakup",
+            "category": "1",
+            "bleu_score": 0.3333333333333333,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Caroline give a speech at a school?",
+            "answer": "The week before 9 June 2023",
+            "response": "No evidence of a school speech",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline meet up with her friends, family, and mentors?",
+            "answer": "The week before 9 June 2023",
+            "response": "Last week of June 2023",
+            "category": "2",
+            "bleu_score": 0.49123845184678916,
+            "f1_score": 0.5454545454545454,
+            "llm_score": 0
+        },
+        {
+            "question": "How long has Caroline had her current group of friends for?",
+            "answer": "4 years",
+            "response": "4 years",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "Where did Caroline move from 4 years ago?",
+            "answer": "Sweden",
+            "response": "Home country",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How long ago was Caroline's 18th birthday?",
+            "answer": "10 years ago",
+            "response": "10 years ago",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What career path has Caroline decided to persue?",
+            "answer": "counseling or mental health for Transgender people",
+            "response": "Counseling and mental health advocacy.",
+            "category": "1",
+            "bleu_score": 0.423240862445307,
+            "f1_score": 0.5,
+            "llm_score": 1
+        },
+        {
+            "question": "Would Caroline still want to pursue counseling as a career if she hadn't received support growing up?",
+            "answer": "Likely no",
+            "response": "No, support shaped her path.",
+            "category": "3",
+            "bleu_score": 0.14285714285714285,
+            "f1_score": 0.28571428571428575,
+            "llm_score": 1
+        },
+        {
+            "question": "What activities does Melanie partake in?",
+            "answer": "pottery, camping, painting, swimming",
+            "response": "Running, pottery, painting, hiking, swimming.",
+            "category": "1",
+            "bleu_score": 0.6,
+            "f1_score": 0.6666666666666665,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie sign up for a pottery class?",
+            "answer": "2 July 2023",
+            "response": "2 July 2023",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When is Caroline going to the transgender conference?",
+            "answer": "July 2023",
+            "response": "July 2023",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "Where has Melanie camped?",
+            "answer": "beach, mountains, forest",
+            "response": "Beach, mountains, forest",
+            "category": "1",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What do Melanie's kids like?",
+            "answer": "dinosaurs, nature",
+            "response": "Dinosaurs, nature, painting, clay",
+            "category": "1",
+            "bleu_score": 0.42857142857142855,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie go to the museum?",
+            "answer": "5 July 2023",
+            "response": "5 July 2023",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Caroline have a picnic?",
+            "answer": "The week before 6 July 2023",
+            "response": "29 June 2023",
+            "category": "2",
+            "bleu_score": 0.12262648039048077,
+            "f1_score": 0.2222222222222222,
+            "llm_score": 1
+        },
+        {
+            "question": "Would Caroline likely have Dr. Seuss books on her bookshelf?",
+            "answer": "Yes, since she collects classic children's books",
+            "response": "Yes, she collects kids' books.",
+            "category": "3",
+            "bleu_score": 0.5515605641153721,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What books has Melanie read?",
+            "answer": "\"Nothing is Impossible\", \"Charlotte's Web\"",
+            "response": "Charlotte's Web, a book that reminds her to pursue dreams (read last year)",
+            "category": "1",
+            "bleu_score": 0.23529411764705885,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What does Melanie do to destress?",
+            "answer": "Running, pottery",
+            "response": "Running, painting, pottery, spending time with family and pets",
+            "category": "1",
+            "bleu_score": 0.25,
+            "f1_score": 0.3636363636363636,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Caroline go to the LGBTQ conference?",
+            "answer": "10 July 2023",
+            "response": "10 July 2023",
+            "category": "2",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie read the book \"nothing is impossible\"?",
+            "answer": "2022",
+            "response": "Book not mentioned in memories",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Caroline pursue writing as a career option?",
+            "answer": "LIkely no; though she likes reading, she wants to be a counselor",
+            "response": "No evidence of writing as a career.",
+            "category": "3",
+            "bleu_score": 0.11809163818525367,
+            "f1_score": 0.1111111111111111,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline go to the adoption meeting?",
+            "answer": "The friday before 15 July 2023",
+            "response": "Last Friday, 7 July 2023",
+            "category": "2",
+            "bleu_score": 0.5,
+            "f1_score": 0.5454545454545454,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie go to the pottery workshop?",
+            "answer": "The Friday before 15 July 2023",
+            "response": "Last Friday (14 July 2023)",
+            "category": "2",
+            "bleu_score": 0.42857142857142855,
+            "f1_score": 0.3636363636363636,
+            "llm_score": 1
+        },
+        {
+            "question": "Would Melanie be considered a member of the LGBTQ community?",
+            "answer": "Likely no, she does not refer to herself as part of it",
+            "response": "No evidence of Melanie being LGBTQ.",
+            "category": "3",
+            "bleu_score": 0.12124938447912854,
+            "f1_score": 0.2222222222222222,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie go camping in June?",
+            "answer": "The week before 27 June 2023",
+            "response": "27 June 2023",
+            "category": "2",
+            "bleu_score": 0.36787944117144233,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "What LGBTQ+ events has Caroline participated in?",
+            "answer": "Pride parade, school speech, support group",
+            "response": "LGBTQ conference, pride parade, support group, counseling workshop.",
+            "category": "1",
+            "bleu_score": 0.5,
+            "f1_score": 0.5714285714285715,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Caroline go to a pride parade during the summer?",
+            "answer": "The week before 3 July 2023",
+            "response": "3 July 2023",
+            "category": "2",
+            "bleu_score": 0.36787944117144233,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "What events has Caroline participated in to help children?",
+            "answer": "Mentoring program, school speech",
+            "response": "Adopting, reading to kids, sharing stories.",
+            "category": "1",
+            "bleu_score": 0.11111111111111109,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie go camping in July?",
+            "answer": "two weekends before 17 July 2023",
+            "response": "15 July 2023",
+            "category": "2",
+            "bleu_score": 0.24525296078096154,
+            "f1_score": 0.4444444444444444,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline join a mentorship program?",
+            "answer": "The weekend before 17 July 2023",
+            "response": "No evidence found",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What did Melanie paint recently?",
+            "answer": "sunset",
+            "response": "Nature-inspired painting last weekend",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What activities has Melanie done with her family?",
+            "answer": "Pottery, painting, camping, museum, swimming, hiking",
+            "response": "Camping, hiking, exploring nature",
+            "category": "1",
+            "bleu_score": 0.28973213900471884,
+            "f1_score": 0.4,
+            "llm_score": 1
+        },
+        {
+            "question": "In what ways is Caroline participating in the LGBTQ community?",
+            "answer": "Joining activist group, going to pride parades, participating in an art show, mentoring program",
+            "response": "Attending conferences, pride parades, support groups, counseling workshops, and giving talks.",
+            "category": "1",
+            "bleu_score": 0.29356658212921116,
+            "f1_score": 0.16,
+            "llm_score": 0
+        },
+        {
+            "question": "How many times has Melanie gone to the beach in 2023?",
+            "answer": "2",
+            "response": "1 time",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline join a new activist group?",
+            "answer": "The Tuesday before 20 July 2023",
+            "response": "No evidence found",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Melanie be more interested in going to a national park or a theme park?",
+            "answer": "National park; she likes the outdoors",
+            "response": "National park",
+            "category": "3",
+            "bleu_score": 0.0820849986238988,
+            "f1_score": 0.25,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of art does Caroline make?",
+            "answer": "abstract art",
+            "response": "Painting and piano",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When is Melanie's daughter's birthday?",
+            "answer": "13 August",
+            "response": "Unknown",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline attend a pride parade in August?",
+            "answer": "The Friday before 14 August 2023",
+            "response": "Caroline did not attend a pride parade in August.",
+            "category": "2",
+            "bleu_score": 0.10000000000000002,
+            "f1_score": 0.13333333333333333,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Melanie be considered an ally to the transgender community?",
+            "answer": "Yes, she is supportive",
+            "response": "Yes, Melanie is an ally.",
+            "category": "3",
+            "bleu_score": 0.42857142857142855,
+            "f1_score": 0.4444444444444445,
+            "llm_score": 1
+        },
+        {
+            "question": "Who supports Caroline when she has a negative experience?",
+            "answer": "Her mentors, family, and friends",
+            "response": "Friends, family, and mentors",
+            "category": "1",
+            "bleu_score": 0.846481724890614,
+            "f1_score": 0.888888888888889,
+            "llm_score": 1
+        },
+        {
+            "question": "What types of pottery have Melanie and her kids made?",
+            "answer": "bowls, cup",
+            "response": "Pots and nature-inspired paintings",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline and Melanie go to a pride fesetival together?",
+            "answer": "2022",
+            "response": "They did not attend together.",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What would Caroline's political leaning likely be?",
+            "answer": "Liberal",
+            "response": "Based on the memories, Caroline's political leaning would likely be liberal.",
+            "category": "3",
+            "bleu_score": 0.07142857142857141,
+            "f1_score": 0.16666666666666669,
+            "llm_score": 1
+        },
+        {
+            "question": "What has Melanie painted?",
+            "answer": "Horse, sunset, sunrise",
+            "response": "Lake sunrise and nature-inspired paintings",
+            "category": "1",
+            "bleu_score": 0.2,
+            "f1_score": 0.25,
+            "llm_score": 1
+        },
+        {
+            "question": "What are Melanie's pets' names?",
+            "answer": "Oliver, Luna, Bailey",
+            "response": "Luna and Oliver",
+            "category": "1",
+            "bleu_score": 0.3422780793550613,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Caroline apply to adoption agencies?",
+            "answer": "The week of 23 August 2023",
+            "response": "No specific date mentioned",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline draw a self-portrait?",
+            "answer": "The week before 23 August 2023",
+            "response": "No evidence found",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What subject have Caroline and Melanie both painted?",
+            "answer": "Sunsets",
+            "response": "Nature",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What symbols are important to Caroline?",
+            "answer": "Rainbow flag, transgender symbol",
+            "response": "Love, faith, strength, family, blue, roses",
+            "category": "1",
+            "bleu_score": 0.0909090909090909,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline encounter people on a hike and have a negative experience?",
+            "answer": "The week before 25 August 2023",
+            "response": "No evidence of negative experience",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie make a plate in pottery class?",
+            "answer": "24 August 2023",
+            "response": "Memories do not mention Melanie making a plate.",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Caroline be considered religious?",
+            "answer": "Somewhat, but not extremely religious",
+            "response": "No evidence of religiosity",
+            "category": "3",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What instruments does Melanie play?",
+            "answer": "clarinet and violin",
+            "response": "No instruments mentioned",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What musical artists/bands has Melanie seen?",
+            "answer": "Summer Sounds, Matt Patterson",
+            "response": "No information available",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie go to the park?",
+            "answer": "27 August 2023",
+            "response": "No mention of park visit",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When is Caroline's youth center putting on a talent show?",
+            "answer": "September 2023",
+            "response": "No information available",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Melanie likely enjoy the song \"The Four Seasons\" by Vivaldi?",
+            "answer": "Yes; it's classical music",
+            "response": "No evidence of music preference.",
+            "category": "3",
+            "bleu_score": 0.16666666666666669,
+            "f1_score": 0.22222222222222224,
+            "llm_score": 0
+        },
+        {
+            "question": "What are some changes Caroline has faced during her transition journey?",
+            "answer": "Changes to her body, losing unsupportive friends",
+            "response": "Support, self-acceptance, mental health, advocacy, community connection.",
+            "category": "1",
+            "bleu_score": 0.08333333333333333,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Melanie do with her family on hikes?",
+            "answer": "Roast marshmallows, tell stories",
+            "response": "Roast marshmallows, enjoy nature, and bond together.",
+            "category": "1",
+            "bleu_score": 0.3,
+            "f1_score": 0.36363636363636365,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Caroline go biking with friends?",
+            "answer": "The weekend before 13 September 2023",
+            "response": "No biking mentioned",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How long has Melanie been practicing art?",
+            "answer": "Since 2016",
+            "response": "At least since May 2023",
+            "category": "2",
+            "bleu_score": 0.2,
+            "f1_score": 0.28571428571428575,
+            "llm_score": 0
+        },
+        {
+            "question": "What personality traits might Melanie say Caroline has?",
+            "answer": "Thoughtful, authentic, driven",
+            "response": "Kind, courageous, inspiring, supportive, creative.",
+            "category": "3",
+            "bleu_score": 0.2,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What transgender-specific events has Caroline attended?",
+            "answer": "Poetry reading, conference",
+            "response": "LGBTQ conference, support group, pride parade",
+            "category": "1",
+            "bleu_score": 0.25,
+            "f1_score": 0.2222222222222222,
+            "llm_score": 0
+        },
+        {
+            "question": "What book did Melanie read from Caroline's suggestion?",
+            "answer": "\"Becoming Nicole\"",
+            "response": "Becoming Nicole",
+            "category": "1",
+            "bleu_score": 0.36787944117144233,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "When did Melanie's friend adopt a child?",
+            "answer": "2022",
+            "response": "No adoption by Melanie's friend mentioned",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie get hurt?",
+            "answer": "September 2023",
+            "response": "No information about Melanie getting hurt.",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie's family go on a roadtrip?",
+            "answer": "The weekend before 20 October 2023",
+            "response": "No roadtrip mentioned",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How many children does Melanie have?",
+            "answer": "3",
+            "response": "The memories do not specify the exact number of children Melanie has. However, references to \"the kids,\" \"two younger children,\" and group activities imply multiple children, but no precise count is given.\n\nAnswer: Not specified",
+            "category": "1",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie go on a hike after the roadtrip?",
+            "answer": "19 October 2023",
+            "response": "15 July 2023",
+            "category": "1",
+            "bleu_score": 0.3333333333333333,
+            "f1_score": 0.3333333333333333,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Melanie go on another roadtrip soon?",
+            "answer": "Likely no; since this one went badly",
+            "response": "No clear indication of a future roadtrip.",
+            "category": "3",
+            "bleu_score": 0.12500000000000003,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What items has Melanie bought?",
+            "answer": "Figurines, shoes",
+            "response": "New shoes",
+            "category": "1",
+            "bleu_score": 0.3032653298563167,
+            "f1_score": 0.5,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Caroline pass the adoption interview?",
+            "answer": "The Friday before 22 October 2023",
+            "response": "Last Friday, 14 July 2023",
+            "category": "2",
+            "bleu_score": 0.3333333333333333,
+            "f1_score": 0.3636363636363636,
+            "llm_score": 0
+        },
+        {
+            "question": "When did Melanie buy the figurines?",
+            "answer": "21 October 2023",
+            "response": "No information about figurines purchase",
+            "category": "2",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Would Caroline want to move back to her home country soon?",
+            "answer": "No; she's in the process of adopting children.",
+            "response": "No, Caroline has a strong support system and is focused on her transition and adoption journey in her current location.",
+            "category": "3",
+            "bleu_score": 0.13636363636363635,
+            "f1_score": 0.07692307692307691,
+            "llm_score": 1
+        },
+        {
+            "question": "What did the charity race raise awareness for?",
+            "answer": "mental health",
+            "response": "Mental health",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Melanie realize after the charity race?",
+            "answer": "self-care is important",
+            "response": "To determine what Melanie realized after the charity race, let's analyze the relevant memories:\n\n1. From Melanie's memory at \"1:14 pm on 25 May, 2023\":  \n   \"Melanie ran a charity race for mental health last Saturday and found it rewarding.\"\n\n2. Also from the same timestamp:  \n   \"The race made Melanie think about taking care of our minds.\"\n\nThis directly indicates that after the race, Melanie began reflecting on mental well-being.\n\nTherefore, the realization was about the importance of mental self-care.\n\nAnswer: Taking care of minds matters",
+            "category": "4",
+            "bleu_score": 0.009523809523809526,
+            "f1_score": 0.029850746268656716,
+            "llm_score": 1
+        },
+        {
+            "question": "How does Melanie prioritize self-care?",
+            "answer": "by carving out some me-time each day for activities like running, reading, or playing the violin",
+            "response": "Running, pottery, painting, and family time",
+            "category": "4",
+            "bleu_score": 0.12262648039048077,
+            "f1_score": 0.09090909090909091,
+            "llm_score": 0
+        },
+        {
+            "question": "What are Caroline's plans for the summer?",
+            "answer": "researching adoption agencies",
+            "response": "Attending a transgender conference, creating art, and pursuing adoption.",
+            "category": "4",
+            "bleu_score": 0.08333333333333333,
+            "f1_score": 0.16666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What type of individuals does the adoption agency Caroline is considering support?",
+            "answer": "LGBTQ+ individuals",
+            "response": "LGBTQ+ individuals",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "Why did Caroline choose the adoption agency?",
+            "answer": "because of their inclusivity and support for LGBTQ+ individuals",
+            "response": "For its LGBTQ+ inclusivity and support",
+            "category": "4",
+            "bleu_score": 0.5054422164271946,
+            "f1_score": 0.6666666666666667,
+            "llm_score": 1
+        },
+        {
+            "question": "What is Caroline excited about in the adoption process?",
+            "answer": "creating a family for kids who need one",
+            "response": "Meeting the community and advocacy.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Melanie think about Caroline's decision to adopt?",
+            "answer": "she thinks Caroline is doing something amazing and will be an awesome mom",
+            "response": "Melanie thinks Caroline will be an awesome mom.",
+            "category": "4",
+            "bleu_score": 0.4986958576677425,
+            "f1_score": 0.6666666666666667,
+            "llm_score": 1
+        },
+        {
+            "question": "How long have Mel and her husband been married?",
+            "answer": "Mel and her husband have been married for 5 years.",
+            "response": "5 years",
+            "category": "4",
+            "bleu_score": 0.011108996538242306,
+            "f1_score": 0.33333333333333337,
+            "llm_score": 1
+        },
+        {
+            "question": "What does Caroline's necklace symbolize?",
+            "answer": "love, faith, and strength",
+            "response": "Love, faith, and strength",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What country is Caroline's grandma from?",
+            "answer": "Sweden",
+            "response": "Sweden",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What was grandma's gift to Caroline?",
+            "answer": "necklace",
+            "response": "A necklace",
+            "category": "4",
+            "bleu_score": 0.5,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What is Melanie's hand-painted bowl a reminder of?",
+            "answer": "art and self-expression",
+            "response": "The bowl was made by Melanie, not given to her. It represents her creativity and emotional expression through pottery. \n\nAnswer: Her creativity and emotions.",
+            "category": "4",
+            "bleu_score": 0.034482758620689655,
+            "f1_score": 0.08695652173913045,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Melanie and her family do while camping?",
+            "answer": "explored nature, roasted marshmallows, and went on a hike",
+            "response": "Hiked, explored forests, and enjoyed nature.",
+            "category": "4",
+            "bleu_score": 0.44485411273156,
+            "f1_score": 0.4,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of counseling and mental health services is Caroline interested in pursuing?",
+            "answer": "working with trans people, helping them accept themselves and supporting their mental health",
+            "response": "LGBTQ+ and trans mental health counseling.",
+            "category": "4",
+            "bleu_score": 0.21021682352653848,
+            "f1_score": 0.42105263157894735,
+            "llm_score": 1
+        },
+        {
+            "question": "What workshop did Caroline attend recently?",
+            "answer": "LGBTQ+ counseling workshop",
+            "response": "LGBTQ+ counseling workshop",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What was discussed in the LGBTQ+ counseling workshop?",
+            "answer": "therapeutic methods and how to best work with trans people",
+            "response": "Therapeutic methods for trans people and creating safe spaces.",
+            "category": "4",
+            "bleu_score": 0.5,
+            "f1_score": 0.5263157894736842,
+            "llm_score": 1
+        },
+        {
+            "question": "What motivated Caroline to pursue counseling?",
+            "answer": "her own journey and the support she received, and how counseling improved her life",
+            "response": "Personal mental health struggles and support from counseling",
+            "category": "4",
+            "bleu_score": 0.15632325737944064,
+            "f1_score": 0.3,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of place does Caroline want to create for people?",
+            "answer": "a safe and inviting place for people to grow",
+            "response": "A supportive, compassionate community where people feel accepted and can share stories.",
+            "category": "4",
+            "bleu_score": 0.21428571428571425,
+            "f1_score": 0.28571428571428575,
+            "llm_score": 1
+        },
+        {
+            "question": "Did Melanie make the black and white bowl in the photo?",
+            "answer": "Yes",
+            "response": "Yes, Melanie made the bowl.",
+            "category": "4",
+            "bleu_score": 0.14285714285714285,
+            "f1_score": 0.33333333333333337,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of books does Caroline have in her library?",
+            "answer": "kids' books - classics, stories from different cultures, educational books",
+            "response": "Kids' books, classics, cultural stories, educational books",
+            "category": "4",
+            "bleu_score": 0.6821614784251477,
+            "f1_score": 0.6666666666666667,
+            "llm_score": 1
+        },
+        {
+            "question": "What was Melanie's favorite book from her childhood?",
+            "answer": "\"Charlotte's Web\"",
+            "response": "Charlotte's Web",
+            "category": "4",
+            "bleu_score": 0.513417119032592,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What book did Caroline recommend to Melanie?",
+            "answer": "\"Becoming Nicole\"",
+            "response": "Becoming Nicole by Amy Ellis Nutt",
+            "category": "4",
+            "bleu_score": 0.3333333333333333,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Caroline take away from the book \"Becoming Nicole\"?",
+            "answer": "Lessons on self-acceptance and finding support",
+            "response": "Hope and inspiration for her own journey.",
+            "category": "4",
+            "bleu_score": 0.12500000000000003,
+            "f1_score": 0.15384615384615383,
+            "llm_score": 1
+        },
+        {
+            "question": "What are the new shoes that Melanie got used for?",
+            "answer": "Running",
+            "response": "For running",
+            "category": "4",
+            "bleu_score": 0.5,
+            "f1_score": 0.6666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What is Melanie's reason for getting into running?",
+            "answer": "To de-stress and clear her mind",
+            "response": "To determine Melanie's reason for getting into running, let's analyze the relevant memories:\n\n1. From Melanie's memories on 12 July 2023:\n   - \"Melanie's running has been great for her headspace\"\n   - \"Melanie has been running farther to de-stress\"\n\n2. From Caroline's memories on 25 May 2023:\n   - \"Caroline believes the race made a difference and raised awareness for mental health\"\n   - \"Caroline thinks the charity race was great\"\n\n3. From Melanie's memory on 25 May 2023:\n   - \"The race made Melanie think about taking care of our minds.\"\n\n4. Also from Melanie's memory on 25 May 2023:\n   - \"Melanie ran a charity race for mental health last Saturday and found it rewarding.\"\n\nLooking at these memories, we can see a clear pattern:\n- Melanie associates running with mental well-being (\"great for her headspace\")\n- She uses running specifically to \"de-stress\"\n- Her charity race was for mental health\n- The race made her think about \"taking care of our minds\"\n\nThe most direct answer comes from Melanie herself stating that running is helping her headspace and helping her de-stress.\n\nMental health and stress relief",
+            "category": "4",
+            "bleu_score": 0.022522522522522518,
+            "f1_score": 0.09259259259259259,
+            "llm_score": 1
+        },
+        {
+            "question": "What does Melanie say running has been great for?",
+            "answer": "Her mental health",
+            "response": "Melanie says running has been great for her headspace.",
+            "category": "4",
+            "bleu_score": 0.10000000000000002,
+            "f1_score": 0.16666666666666666,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Mel and her kids make during the pottery workshop?",
+            "answer": "pots",
+            "response": "Pots",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What kind of pot did Mel and her kids make with clay?",
+            "answer": "a cup with a dog face on it",
+            "response": "Clay pots at pottery workshop",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What creative project do Mel and her kids do together besides pottery?",
+            "answer": "painting",
+            "response": "Painting nature-inspired artworks together.",
+            "category": "4",
+            "bleu_score": 0.2,
+            "f1_score": 0.4,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Mel and her kids paint in their latest project in July 2023?",
+            "answer": "a sunset with a palm tree",
+            "response": "Nature-inspired paintings",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Caroline see at the council meeting for adoption?",
+            "answer": "many people wanting to create loving homes for children in need",
+            "response": "No information about what was seen at the meeting.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What do sunflowers represent according to Caroline?",
+            "answer": "warmth and happiness",
+            "response": "Warmth and happiness",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "Why are flowers important to Melanie?",
+            "answer": "They remind her to appreciate the small moments and were a part of her wedding decor",
+            "response": "Remind her of her wedding day",
+            "category": "4",
+            "bleu_score": 0.1573963356979682,
+            "f1_score": 0.4,
+            "llm_score": 1
+        },
+        {
+            "question": "What inspired Caroline's painting for the art show?",
+            "answer": "visiting an LGBTQ center and wanting to capture unity and strength",
+            "response": "No information about Caroline's painting or inspiration is available.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How often does Melanie go to the beach with her kids?",
+            "answer": "once or twice a year",
+            "response": "Once or twice a year",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Melanie and her family see during their camping trip last year?",
+            "answer": "Perseid meteor shower",
+            "response": "Perseid meteor shower",
+            "category": "4",
+            "bleu_score": 1.0,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "How did Melanie feel while watching the meteor shower?",
+            "answer": "in awe of the universe",
+            "response": "In awe of the universe.",
+            "category": "4",
+            "bleu_score": 0.8333333333333334,
+            "f1_score": 1.0,
+            "llm_score": 1
+        },
+        {
+            "question": "Whose birthday did Melanie celebrate recently?",
+            "answer": "Melanie's daughter",
+            "response": "The memories do not mention Melanie celebrating anyone's birthday recently.",
+            "category": "4",
+            "bleu_score": 0.16666666666666669,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Who performed at the concert at Melanie's daughter's birthday?",
+            "answer": "Matt Patterson",
+            "response": "No concert mentioned",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Why did Melanie choose to use colors and patterns in her pottery project?",
+            "answer": "She wanted to catch the eye and make people smile.",
+            "response": "To express emotions and bring joy.",
+            "category": "4",
+            "bleu_score": 0.24202205228903967,
+            "f1_score": 0.25,
+            "llm_score": 1
+        },
+        {
+            "question": "What pet does Caroline have?",
+            "answer": "guinea pig",
+            "response": "No pet mentioned",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What pets does Melanie have?",
+            "answer": "Two cats and a dog",
+            "response": "Luna (dog) and Oliver (cat)",
+            "category": "4",
+            "bleu_score": 0.2222222222222222,
+            "f1_score": 0.20000000000000004,
+            "llm_score": 0
+        },
+        {
+            "question": "Where did Oliver hide his bone once?",
+            "answer": "In Melanie's slipper",
+            "response": "No information about Oliver hiding a bone.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What activity did Caroline used to do with her dad?",
+            "answer": "Horseback riding",
+            "response": "No information available",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What did Caroline make for a local church?",
+            "answer": "a stained glass window",
+            "response": "No information available.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What did Caroline find in her neighborhood during her walk?",
+            "answer": "a rainbow sidewalk",
+            "response": "No information available",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Which song motivates Caroline to be courageous?",
+            "answer": "Brave by Sara Bareilles",
+            "response": "No song mentioned",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Which  classical musicians does Melanie enjoy listening to?",
+            "answer": "Bach and Mozart",
+            "response": "No classical musicians mentioned",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "Who is Melanie a fan of in terms of modern music?",
+            "answer": "Ed Sheeran",
+            "response": "No information available",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How long has Melanie been creating art?",
+            "answer": "7 years",
+            "response": "At least since last year.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What precautionary sign did Melanie see at the caf\u00e9?",
+            "answer": "A sign stating that someone is not being able to leave",
+            "response": "No mention of a caf\u00e9 or precautionary sign in memories.",
+            "category": "4",
+            "bleu_score": 0.18181818181818182,
+            "f1_score": 0.1904761904761905,
+            "llm_score": 0
+        },
+        {
+            "question": "What advice does Caroline give for getting started with adoption?",
+            "answer": "Do research, find an adoption agency or lawyer, gather necessary documents, and prepare emotionally.",
+            "response": "Attend council meetings, seek support, and connect with others.",
+            "category": "4",
+            "bleu_score": 0.2021768865708778,
+            "f1_score": 0.08695652173913043,
+            "llm_score": 0
+        },
+        {
+            "question": "What setback did Melanie face in October 2023?",
+            "answer": "She got hurt and had to take a break from pottery.",
+            "response": "No setback mentioned",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Melanie do to keep herself busy during her pottery break?",
+            "answer": "Read a book and paint.",
+            "response": "Melanie runs to de-stress during pottery breaks.",
+            "category": "4",
+            "bleu_score": 0.12500000000000003,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What painting did Melanie show to Caroline on October 13, 2023?",
+            "answer": "A painting inspired by sunsets with a pink sky.",
+            "response": "No painting was shown on that date.",
+            "category": "4",
+            "bleu_score": 0.19470019576785122,
+            "f1_score": 0.13333333333333333,
+            "llm_score": 0
+        },
+        {
+            "question": "What kind of painting did Caroline share with Melanie on October 13, 2023?",
+            "answer": "An abstract painting with blue streaks on a wall.",
+            "response": "No painting shared on that date",
+            "category": "4",
+            "bleu_score": 0.17113903967753066,
+            "f1_score": 0.26666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "What was the poetry reading that Caroline attended about?",
+            "answer": "It was a transgender poetry reading where transgender people shared their stories.",
+            "response": "No poetry reading mentioned",
+            "category": "4",
+            "bleu_score": 0.052699612280932166,
+            "f1_score": 0.26666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "What did the posters at the poetry reading say?",
+            "answer": "\"Trans Lives Matter\"",
+            "response": "No information about posters at a poetry reading is available in the memories.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What does Caroline's drawing symbolize for her?",
+            "answer": "Freedom and being true to herself.",
+            "response": "The memories do not mention a drawing by Caroline. They reference a painting, but it is not explicitly stated that Caroline created it. On 15 July 2023, Caroline comments on \"the painting\" and notes it highlights nature's beauty, but there's no indication this is her own artwork or what it would symbolize for her. No memory directly addresses a drawing made by Caroline.\n\nAnswer: Not specified",
+            "category": "4",
+            "bleu_score": 0.025641025641025644,
+            "f1_score": 0.03636363636363636,
+            "llm_score": 0
+        },
+        {
+            "question": "How do Melanie and Caroline describe their journey through life together?",
+            "answer": "An ongoing adventure of learning and growing.",
+            "response": "Supportive, inspiring, and impactful together.",
+            "category": "4",
+            "bleu_score": 0.25,
+            "f1_score": 0.16666666666666666,
+            "llm_score": 0
+        },
+        {
+            "question": "What happened to Melanie's son on their road trip?",
+            "answer": "He got into an accident",
+            "response": "No information about Melanie's son or a road trip.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How did Melanie's son handle the accident?",
+            "answer": "He was scared but reassured by his family",
+            "response": "No information about an accident or Melanie's son.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How did Melanie feel about her family after the accident?",
+            "answer": "They are important and mean the world to her",
+            "response": "No mention of an accident in memories.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How did Melanie's children handle the accident?",
+            "answer": "They were scared but resilient",
+            "response": "No mention of an accident.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "How did Melanie feel after the accident?",
+            "answer": "Grateful and thankful for her family",
+            "response": "No information about an accident is mentioned in the memories.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What was Melanie's reaction to her children enjoying the Grand Canyon?",
+            "answer": "She was happy and thankful",
+            "response": "No mention of Grand Canyon visit",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 0
+        },
+        {
+            "question": "What do Melanie's family give her?",
+            "answer": "Strength and motivation",
+            "response": "Joy and love",
+            "category": "4",
+            "bleu_score": 0.3333333333333333,
+            "f1_score": 0.3333333333333333,
+            "llm_score": 0
+        },
+        {
+            "question": "How did Melanie feel about her family supporting her?",
+            "answer": "She appreciated them a lot",
+            "response": "Grateful and motivated, finding joy and strength in their support.",
+            "category": "4",
+            "bleu_score": 0,
+            "f1_score": 0.0,
+            "llm_score": 1
+        },
+        {
+            "question": "What did Melanie do after the road trip to relax?",
+            "answer": "Went on a nature walk or hike",
+            "response": "Had a quiet weekend, hung with kids",
+            "category": "4",
+            "bleu_score": 0.12500000000000003,
+            "f1_score": 0.14285714285714285,
+            "llm_score": 0
+        }
+    ]
+}

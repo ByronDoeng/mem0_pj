@@ -1,0 +1,1285 @@
+2025-12-13 22:59:54,732 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: GET https://api.mem0.ai/v1/ping/ "HTTP/1.1 200 OK"
+2025-12-13 22:59:56,346 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 22:59:56,400 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:56,453 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:56,510 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:56,838 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 22:59:56,888 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:56,952 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,001 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,112 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 22:59:57,157 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,208 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,256 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,275 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 22:59:57,326 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,374 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,419 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,555 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,603 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:57,654 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,044 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,093 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,154 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,306 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,355 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,417 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,468 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,513 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,560 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,728 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,774 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:58,820 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,198 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,244 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,302 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,465 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,536 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,580 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,614 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,674 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 22:59:59,714 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:01,754 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:01,806 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:01,860 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:01,911 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,254 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:02,321 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,368 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,402 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:02,420 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,444 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,498 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,545 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:02,958 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,008 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,063 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,435 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:03,465 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,480 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,529 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,531 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,576 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,591 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,594 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,649 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:03,692 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,104 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,152 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,201 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,621 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,640 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,667 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,690 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,731 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,736 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,737 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,778 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:04,828 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:05,783 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:05,830 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:05,883 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:07,407 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:07,454 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:07,504 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:07,554 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:07,880 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:07,926 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:07,972 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,032 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,602 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,663 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,670 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:08,713 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:08,715 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,728 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,758 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,763 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,805 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,821 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:08,848 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,080 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,130 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,172 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,797 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,846 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,884 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,892 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,915 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,928 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,935 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,973 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:09,997 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:10,220 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:10,270 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:10,316 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:11,026 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:11,055 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:11,069 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:11,102 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:11,132 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:11,149 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:12,964 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:13,008 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,070 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,120 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,226 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:13,285 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,330 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,376 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,685 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:13,730 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,773 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:13,828 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,185 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,231 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,257 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:14,281 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,306 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,352 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,401 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,423 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,470 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,516 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,889 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,934 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:14,978 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,328 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,381 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,428 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,457 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,525 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,562 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,572 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,609 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:15,661 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:16,023 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:16,085 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:16,132 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:16,617 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:16,663 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:16,714 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:18,878 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:18,917 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:18,927 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:18,963 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:18,972 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,012 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,016 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,056 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,443 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:19,485 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,534 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,578 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:19,894 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:19,961 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,008 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,056 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,078 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,105 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,125 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,169 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,171 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,216 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,626 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,672 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:20,722 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,100 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,146 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,190 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,233 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,261 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,273 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,308 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,314 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,361 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,769 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,814 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:21,859 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:22,237 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:22,282 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:22,332 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:23,722 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:23,771 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:23,802 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:23,835 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:23,851 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:23,880 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:23,922 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:23,970 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:24,947 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:24,996 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,033 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,041 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,083 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:25,086 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,131 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,136 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:25,158 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,190 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,208 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,238 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,248 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:25,302 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,111 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,177 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,178 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,221 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,229 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,276 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,293 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,338 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,366 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,399 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,410 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:26,461 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:27,448 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:27,505 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:27,515 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:27,548 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:27,560 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:27,604 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,181 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:29,206 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:29,252 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,266 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,311 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,313 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,358 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,360 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,433 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:29,480 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,524 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,575 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,787 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:29,834 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,880 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:29,925 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,403 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,425 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,452 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,472 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,500 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,526 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,619 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,665 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,734 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:30,974 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,045 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,091 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,550 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,573 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,601 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,619 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,643 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,666 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,779 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,821 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:31,882 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:32,140 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:32,209 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:32,253 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:33,695 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:33,761 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:33,817 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:33,865 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,024 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:34,072 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,129 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,160 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:34,177 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,207 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,257 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,304 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,473 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:34,519 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,564 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,612 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,910 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:34,955 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,002 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,225 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,270 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,313 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,346 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,396 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,442 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,662 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,707 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:35,754 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,045 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,089 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,141 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,356 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,402 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,448 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,511 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,554 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,603 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,821 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,868 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:36,909 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:38,775 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:38,819 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:38,863 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:38,911 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:38,990 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:39,037 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:39,087 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:39,147 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:39,447 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:39,507 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:39,576 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:39,620 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:39,959 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,008 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,073 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,196 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,254 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,309 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | httpx - INFO - _client.py:1025 - _send_single_request - HTTP Request: POST https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions "HTTP/1.1 200 OK"
+2025-12-13 23:00:40,323 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,357 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,403 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,445 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,662 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,710 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:40,758 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:41,120 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 1/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:41,168 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 2/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
+2025-12-13 23:00:41,211 | trace-id | path=None | env=prod | user_type=opensource | user_name=memos | memos.api.client - ERROR - client.py:81 - add_message - Failed to add memory (retry 3/3): 1 validation error for MemOSAddResponse
+data
+  Input should be a valid dictionary or instance of AddMessageData [type=model_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.12/v/model_type
